@@ -1,0 +1,10 @@
+<!--
+     SPDX-FileCopyrightText: 2026 HachimiAOSP
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="android.overlay.hachimi.wallpaper">
+    <overlay android:targetPackage="android"
+             android:isStatic="true"
+             android:priority="10" />
+</manifest>
