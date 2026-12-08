@@ -1,0 +1,9 @@
+#
+# Copyright (C) 2026 The HachimiAOSP Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# HachimiAOSP version & build metadata
+ro.hachimi.version                      u:object_r:hachimi_version_prop:s0 exact string
+ro.hachimi.maintainer                   u:object_r:hachimi_version_prop:s0 exact string
+ro.hachimi.build_date                   u:object_r:hachimi_version_prop:s0 exact string
