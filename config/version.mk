@@ -4,7 +4,7 @@
 #
 
 HACHIMI_VERSION := 17.2
-HACHIMI_BUILD_DATE := $(shell date -u +%Y%m%d-%H%M)
+HACHIMI_BUILD_DATE := $(shell date -u +%Y%m%d)
 HACHIMI_MAINTAINER ?= Unknown
 
 PRODUCT_PRODUCT_PROPERTIES += \
